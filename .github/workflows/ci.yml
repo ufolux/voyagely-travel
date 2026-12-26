@@ -1,0 +1,40 @@
+name: 检查
+
+on:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test test/site.test.mjs
+      - run: node src/build.mjs dist
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -q fonts-noto-cjk
+      - run: npm install --no-save --no-package-lock playwright@1.66.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node src/build.mjs dist
+      - run: node test/browser.mjs dist
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: shots
