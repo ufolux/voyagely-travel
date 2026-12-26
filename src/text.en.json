@@ -1,0 +1,178 @@
+{
+ "lang": "en",
+ "dir": "",
+ "name": "Voyagely",
+ "other": {
+  "lang": "zh-Hans",
+  "label": "中文"
+ },
+ "title": "Voyagely: Trip Planner Map for iPhone and iPad",
+ "description": "Plan a trip day by day on the map. Voyagely joins your stops into routes, keeps trains, flights and hotels in place, and tells you when to leave.",
+ "ogTitle": "See every day of your trip on the map",
+ "ogAlt": "Voyagely showing a day in Kyoto as a route on the map",
+ "search": "Landing page for Voyagely, a trip planner for iPhone and iPad that draws each day as a route on a map. It has screens of a sample Japan trip to switch between, and a small demo where you add places to a day in Kyoto. Mint, blue and coral colours.",
+ "skip": "Skip to content",
+ "nav": [
+  [
+   "#plan",
+   "Plan"
+  ],
+  [
+   "#bookings",
+   "Bookings"
+  ],
+  [
+   "#today",
+   "On the way"
+  ],
+  [
+   "#questions",
+   "Questions"
+  ]
+ ],
+ "soon": "Coming soon to iPhone and iPad",
+ "get": "Get Voyagely",
+ "h1": "See every day of your trip on the map",
+ "lead": "Voyagely is a trip planner that turns each day into a route, with the travel time between stops. See what fits before you go.",
+ "try": "Try planning a day",
+ "viewsLabel": "Choose a day of the sample trip",
+ "views": [
+  [
+   "trip",
+   "Whole trip",
+   "Four days in Tokyo, Kyoto and Osaka. Each day has its own color."
+  ],
+  [
+   "day2",
+   "Day 2",
+   "A morning in Ginza, then the 13:00 train from Tokyo to Kyoto."
+  ],
+  [
+   "day3",
+   "Day 3",
+   "Kinkaku-ji, Arashiyama and Fushimi Inari, with driving times on the route."
+  ]
+ ],
+ "viewAlt": [
+  "Voyagely on iPad: a four-day Japan trip, with the list of stops beside a map of all four days",
+  "Voyagely on iPad: day 2, with the train from Tokyo to Kyoto drawn on the map",
+  "Voyagely on iPad: day 3 in Kyoto, three stops joined by a route with 21 and 42 minute drives"
+ ],
+ "sample": "Sample trip in Voyagely on iPad. Maps by Apple Maps.",
+ "planTitle": "Add a place and it lands where it fits",
+ "planText": "Search, or tap anything on the map. Voyagely suggests the day and the position that add the least travel. Try it with this day in Kyoto.",
+ "demo": {
+  "day": "Day 3, Kyoto",
+  "add": "Add or remove a place",
+  "places": {
+   "kinkaku": "Kinkaku-ji",
+   "arashi": "Arashiyama",
+   "fushimi": "Fushimi Inari",
+   "ryoan": "Ryōan-ji",
+   "nijo": "Nijō Castle",
+   "nishiki": "Nishiki Market",
+   "tofuku": "Tōfuku-ji"
+  },
+  "say": "%p fits best %w. It adds %k km.",
+  "after": "after %",
+  "first": "at the start of the day",
+  "removed": "%p is off the plan.",
+  "note": "This demo follows the app's rule and measures in straight lines. In the app, the travel times come from Apple Maps.",
+  "mapLabel": "The day's stops at their real positions, joined in order",
+  "sayNear": "%p fits best %w. It's right on the way."
+ },
+ "bookTitle": "Trains, flights and hotels, each on its own day",
+ "bookText": "A booking is part of the plan: the stops after it start when you arrive.",
+ "book": [
+  [
+   "On the list and the map",
+   "Flights, trains, buses, ferries and hotels show up on their day, and on the route."
+  ],
+  [
+   "Details at hand",
+   "Keep confirmation numbers and add the ticket or the PDF. Attachments stay on your device."
+  ],
+  [
+   "A hotel on the way",
+   "Search between the last stop of one day and the first of the next. The smallest detour comes first."
+  ]
+ ],
+ "bookAlt": "Day 2 in Voyagely: Ginza, the Nozomi 221 train to Kyoto, Gion, and two nights at a Kyoto hotel",
+ "arcAlt": "The 13:00 train from Tokyo to Kyoto drawn as a dotted line across the map",
+ "todayTitle": "On the day, just follow the next stop",
+ "todayText": "Start the trip and Voyagely opens on Today: where to go next, and whether you're still on schedule.",
+ "today": [
+  [
+   "10 minutes early",
+   "A reminder before you need to set off."
+  ],
+  [
+   "One tap",
+   "Mark a stop as arrived, skip it, or open directions in your maps app."
+  ],
+  [
+   "Lock Screen",
+   "Keep the next stop there while you're out, or in a widget."
+  ]
+ ],
+ "todayAlt": "The Today page: one of four stops done, on schedule, next stop Ueno Park, with reminders switched on",
+ "moreTitle": "The rest of the trip is covered too",
+ "more": [
+  [
+   "Share the plan",
+   "Send it as a PDF, an image or a calendar file. Notes and confirmation numbers stay out unless you include them."
+  ],
+  [
+   "A better order",
+   "One tap looks for an order that saves travel time, and you decide whether to use it."
+  ],
+  [
+   "Days that are too full",
+   "You get a warning when a day runs late or the stops would make you miss a train."
+  ],
+  [
+   "Checklist and budget",
+   "Tick off what to pack and do, and see what the trip has cost so far."
+  ],
+  [
+   "No signal",
+   "Your changes are saved on the device while you're offline."
+  ],
+  [
+   "Your language",
+   "English, Simplified and Traditional Chinese, Spanish, German and French."
+  ]
+ ],
+ "faqTitle": "Questions",
+ "faq": [
+  [
+   "When can I download it?",
+   "Voyagely isn't on the App Store yet. The link will be on this page as soon as it is."
+  ],
+  [
+   "Which devices does it run on?",
+   "iPhone and iPad with iOS or iPadOS 17.6 or later. On iPad, the list sits beside the map."
+  ],
+  [
+   "Can I plan by car, on foot and by public transport?",
+   "Yes. Choose driving, walking or transit, and the times between stops change with it."
+  ],
+  [
+   "Do I need an account?",
+   "Yes. You sign in with email, Apple or Google, so that your trips can sync between your devices."
+  ],
+  [
+   "What happens to my data?",
+   "Trips are saved on your device and sync to our servers when you're signed in. Tickets and photos you attach aren't uploaded. Searches and places go to Apple Maps, and so does your location if you allow it. If you ask for an AI draft of a trip, the details you enter go to a third-party AI service. There are no ads, no third-party analytics and no tracking across apps."
+  ]
+ ],
+ "endTitle": "Where to next?",
+ "endText": "Put the first day on the map and see how it looks.",
+ "footer": {
+  "privacy": "Privacy",
+  "terms": "Terms",
+  "support": "Support",
+  "pending": "link to come",
+  "apple": "Apple, Apple Maps, iPad, iPadOS and iPhone are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc."
+ }
+}
